@@ -1,0 +1,399 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #12131a;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Buttons */
+.btn-teal {
+  background: #0dcaf0;
+  color: #000;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-teal:hover {
+  background: #00ffe0;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffe0, 0 0 30px #00ffe0;
+}
+
+.btn-outline-teal {
+  border: 2px solid #0dcaf0;
+  color: #0dcaf0;
+}
+
+.btn-outline-teal:hover {
+  background: #0dcaf0;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #0dcaf0, 0 0 30px #0dcaf0;
+}
+
+/* Teal Text Utility */
+.text-teal {
+  color: #0dcaf0;
+}
+
+/* Dark background for login & signup */
+body.bg-gradient {
+  background: linear-gradient(135deg, #0a0a0f, #1a1a2e, #16213e);
+  color: #fff;
+}
+
+/* Form glass box */
+.form-glass {
+  background: rgba(30, 30, 40, 0.95); /* Dark solid look */
+  border-radius: 15px;
+  padding: 40px 30px;
+  max-width: 400px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+  animation: fadeUp 0.8s ease-in-out;
+}
+
+/* Inputs */
+.form-glass input {
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  padding: 12px 15px;
+}
+
+.form-glass input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-glass input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  outline: none;
+  box-shadow: 0 0 10px #0dcaf0;
+  transform: scale(1.02);
+}
+
+/* Buttons */
+.btn-teal {
+  background-color: #0dcaf0;
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-teal:hover {
+  background-color: #0bb8db;
+  transform: translateY(-2px);
+}
+body.bg-gradient {
+  background: linear-gradient(135deg, #0a0a0f, #1a1a2e, #16213e);
+  color: #fff;
+}
+
+.btn-outline-teal {
+  border: 1px solid #0dcaf0;
+  color: #0dcaf0;
+  transition: 0.3s;
+}
+
+.btn-outline-teal:hover {
+  background-color: #0dcaf0;
+  color: #000;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/Frontpic.avif') center center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Navbar link hover animation */
+.navbar-nav .nav-link {
+  position: relative;
+  color: #fff; /* default link color */
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #0d6efd; /* Bootstrap primary blue, change if you want */
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd; /* text color on hover */
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%; /* underline grows smoothly */
+}
+
+
+/* Section Headings */
+h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 50px;
+}
+
+/* Glassmorphism Cards */
+.service-card, .pricing-card, .form-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.service-card:hover, .pricing-card:hover, .form-glass:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px #0dcaf0, 0 0 50px #0dcaf0;
+  border: 1px solid #0dcaf0;
+}
+
+/* Service Card Images */
+.service-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Service Card Overlay */
+.service-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.service-overlay h5 {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.4s ease;
+}
+
+.service-overlay p {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+/* On hover: hide title, show description */
+.service-card:hover .service-overlay h5 {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.service-card:hover .service-overlay p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Pricing Cards */
+.pricing-card {
+  padding: 30px 20px;
+}
+
+.pricing-card .card-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #302b63;
+}
+
+.pricing-card .card-price {
+  font-size: 2rem;
+  color: #0dcaf0;
+  margin-bottom: 20px;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  color: #e0f7fa;
+}
+
+.pricing-card ul li {
+  padding: 8px 0;
+}
+
+/* Contact Form */
+.form-glass {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.form-glass input, .form-glass textarea {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  padding: 10px 15px;
+}
+
+.form-glass input::placeholder, .form-glass textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.form-glass input:focus, .form-glass textarea:focus {
+  background: rgba(255,255,255,0.15);
+  outline: none;
+}
+
+/* Comments Section */
+.comment-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.comment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #0dcaf0, 0 0 40px #0dcaf0;
+  border: 1px solid #0dcaf0;
+}
+
+.comment-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e0f7fa;
+}
+
+
+/* About Section */
+.bg-gradient {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+.about-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.about-image img {
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.1);
+}
+
+/* Stats Cards */
+.stat-card h3 {
+  font-size: 2rem;
+  color: #0dcaf0;
+  margin-bottom: 5px;
+}
+
+/* Footer */
+footer {
+  background: #11121a;
+  color: #fff;
+}
+
+footer a {
+  color: #0dcaf0;
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color: #00ffe0;
+}
+
+/* Responsive Adjustments */
+@media(max-width: 768px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero p { font-size: 1rem; }
+}
+.service-card h5 {
+  font-size: 1.5rem;      /* slightly bigger */
+  font-weight: 600;       /* semi-bold for clarity */
+  margin-bottom: 10px;    /* spacing from description */
+  margin-left: 10px;
+  letter-spacing: 0.5px;  /* small spacing for elegance */
+  color: #0ff;            /* futuristic teal */
+}
+
+.service-card p {
+  font-size: 1rem;        /* readable paragraph size */
+  font-weight: 400;       /* normal weight */
+  line-height: 1.6;       /* more spacing between lines */
+  color: #e0f7fa;         /* lighter teal for contrast */
+  margin-bottom: 10px;       /* no extra spacing needed */
+  margin-left: 10px;
+}
+
+.service-card i {
+  font-size: 3rem;        /* adjust icon size proportionally */
+  margin-top: 10px; 
+  margin-left: 10px;   
+}
+
+.btn-teal {
+  background: #0dcaf0;
+  color: #000;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: 8px 20px;
+  
+  transition: all 0.3s ease;
+}
+
+.btn-teal:hover {
+  background: #00ffe0;
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffe0, 0 0 30px #00ffe0;
+}
